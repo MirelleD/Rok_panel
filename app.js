@@ -1,5 +1,6 @@
 const tg = window.Telegram.WebApp;
 tg.expand();
+tg.ready();
 
 let USER_ROLE = "user";
 let EVENTS = [];
